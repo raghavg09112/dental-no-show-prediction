@@ -59,5 +59,3 @@ An honest result is more useful than an impressive one. Dropping data the front 
 
 ## Files
 - [Presentation slides](DATA_495_Gautam_Project_Showcase.pptx)
-- Presentation recording: RECORDING-LINK
-- Final report: REPORT-LINK
