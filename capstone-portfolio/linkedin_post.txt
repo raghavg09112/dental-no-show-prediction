@@ -1,0 +1,13 @@
+I just finished my B.S. in Analytics at Franklin University! 🎓
+
+For my capstone, I worked with real appointment data from a dental practice to predict which patients were likely to miss their visit, two days ahead.
+
+The biggest lesson wasn't about algorithms. A simple, explainable model held up as well as the complex ones, and once we looked at how many calls the front desk could actually make, the best recommendation was to call every patient two days ahead and use the model on short-staffed days. Knowing the business mattered as much as the model.
+
+You can see the full project here: PORTFOLIO-LINK
+
+I'm looking for data analyst and analytics engineer roles starting in January 2027. If your team is hiring, I'd love to connect!
+
+Thank you to Dr. Jiang Li for the honest feedback that made this project so much better.
+
+#Analytics #DataScience #FranklinUniversity #OpenToWork
