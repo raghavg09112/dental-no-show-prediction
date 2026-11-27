@@ -2,7 +2,7 @@
 
 **Raghav Gautam** · B.S. in Analytics, Franklin University (December 2026) · Columbus, Ohio
 
-📄 [Resume (PDF)](resume.pdf) · 💼 [LinkedIn]((https://www.linkedin.com/in/raghavgautam0911/))
+📄 [Resume (PDF)](resume.pdf) · 💼 (https://www.linkedin.com/in/raghavgautam0911/)
 
 This is my capstone project for the B.S. in Analytics program (Data 495, Fall 2026). I used real appointment data from a dental practice to predict which patients would miss their visit or cancel at the last minute, two days ahead, so the front desk could call them in time.
 
